@@ -1,8 +1,1 @@
-ikujhytgykjdjfukgfhjjhl
-ghkgdkfgGIfFlGGGGG
-GGGFU/G
-
-DFGFHGFJSSDJIUYRJHJ
-AAAAAAAAAAAAAA
-SSSSSSSSSSSS
-DDDDDDDDDDD
+print('Hello world')
